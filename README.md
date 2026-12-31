@@ -43,7 +43,7 @@
 ## Experience
 
 - Shipped production features and UX/accessibility improvements for [Azure CU][Azure CU] as a frontend intern at Microsoft.
-- Built an internal clinical operations system for [Taogeng Medical Group][Taogeng].
+- Contract Software Engineer — Built an internal health examination and reporting system for a medical group.
 - Contributed to open source projects I love: [Lucide][Lucide], [Svgl][Svgl], [Obsidian LiveSync][Self-hosted LiveSync] and [Rosé Pine][Rosé Pine].
 
 [DESIGN]: https://raw.githubusercontent.com/sago-cream/sago-cream/refs/heads/main/design.svg
@@ -74,7 +74,6 @@
 [s9a]: https://github.com/sessatakuma
 
 [Azure CU]: https://contentunderstanding.ai.azure.com/home
-[Taogeng]: https://www.drkidney.com.tw/
 [ccxp]: https://www.ccxp.nthu.edu.tw/ccxp/INQUIRE/
 [ccc]: https://ccc.site.nthu.edu.tw/
 [Lucide]: https://github.com/lucide-icons/lucide
