@@ -43,7 +43,7 @@
 ## Experience
 
 - Shipped production features and UX/accessibility improvements for [Azure CU][Azure CU] as a frontend intern at Microsoft.
-- Contract Software Engineer — Built an internal health examination and reporting system for a medical group.
+- **Lead Software Engineer (Contract)** — Led the development of an internal health examination and reporting system for a medical group.
 - Contributed to open source projects I love: [Lucide][Lucide], [Svgl][Svgl], [Obsidian LiveSync][Self-hosted LiveSync] and [Rosé Pine][Rosé Pine].
 
 [DESIGN]: https://raw.githubusercontent.com/sago-cream/sago-cream/refs/heads/main/design.svg
